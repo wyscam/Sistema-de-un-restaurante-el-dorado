@@ -1,22 +1,6 @@
 # SISTEMA DE INFORMACIÓN WEB – RESTAURANTE EL DORADO
 
-## 1. Información general del proyecto
-
-**Nombre del proyecto:** Desarrollo de un Sistema de Información para el Restaurante EL DORADO.
-
-**Ubicación:** Espinar – Cusco, Perú.
-
-**Institución:** Instituto de Educación Superior Tecnológico Público – Espinar.
-
-**Carrera profesional:** Arquitectura de Plataformas y Servicios de Tecnologías de Información.
-
-**Docente:** Ing. Juan Carlos Quirita Llasa.
-
-**Desarrolladoras:**
-- Delfina Taco Ancca.
-- Wendy Lupaca Cárdenas.
-
-## 2. Descripción del proyecto
+## 1. Descripción del proyecto
 
 El Sistema de Información Web del Restaurante EL DORADO es una aplicación desarrollada para mejorar y automatizar los procesos administrativos y operativos del restaurante, ubicado en la provincia de Espinar – Cusco.
 
@@ -24,11 +8,11 @@ El sistema permite centralizar la gestión de usuarios, pedidos, mesas, producto
 
 Su implementación busca reducir los errores ocasionados por los registros manuales, agilizar la atención al cliente, mejorar el control de inventario y facilitar la administración de las operaciones del restaurante.
 
-## 3. Objetivo del sistema
+## 2. Objetivo del sistema
 
 Desarrollar un sistema de información web que permita optimizar la gestión de pedidos, inventario, ventas y reportes del restaurante EL DORADO, mediante la automatización de sus principales procesos y el control de acceso según los roles de cada trabajador.
 
-## 4. Tecnologías utilizadas
+## 3. Tecnologías utilizadas
 
 Las principales tecnologías y herramientas utilizadas en el desarrollo del sistema son:
 
@@ -46,7 +30,7 @@ Las principales tecnologías y herramientas utilizadas en el desarrollo del sist
 | XAMPP | Entorno de servidor local. |
 | Visual Studio Code | Editor de código fuente. |
 
-## 5. Arquitectura del sistema
+## 4. Arquitectura del sistema
 
 El proyecto está desarrollado utilizando el patrón de arquitectura MVC (Modelo-Vista-Controlador) proporcionado por Laravel.
 
@@ -59,42 +43,42 @@ Sus principales componentes son:
 - **Migraciones:** Definen la estructura de las tablas de la base de datos.
 - **Seeders:** Permiten insertar datos iniciales y registros de prueba.
 
-## 6. Módulos del sistema
+## 5. Módulos del sistema
 
 El sistema cuenta con los siguientes módulos:
 
-### 6.1 Administración
+### 5.1 Administración
 
 - **Dashboard General:** Presenta información resumida e indicadores de las operaciones del restaurante.
 - **Personal y Roles:** Permite administrar los trabajadores, sus cuentas y los roles asignados.
 - **Reportes de Ventas:** Permite consultar información de ventas e ingresos del restaurante.
 
-### 6.2 Catálogo e inventario
+### 5.2 Catálogo e inventario
 
 - **Categorías:** Permite registrar, editar y administrar las categorías de los productos.
 - **Productos y Stock:** Permite gestionar los productos, sus precios y existencias.
 - **Insumos de Cocina:** Permite administrar y controlar los insumos utilizados en la preparación de los alimentos.
 
-### 6.3 Operación de salón
+### 5.3 Operación de salón
 
 - **Plano de Mesas:** Permite visualizar la distribución y disponibilidad de las mesas.
 - **Tomar Pedido:** Permite registrar los pedidos de los clientes, seleccionando mesas, productos y cantidades.
 - **Pedidos Activos:** Permite consultar y realizar el seguimiento de los pedidos registrados.
 
-### 6.4 Área de producción
+### 5.4 Área de producción
 
 - **KDS Comandas Cocina:** Permite visualizar las comandas recibidas y actualizar los estados de preparación de los pedidos.
 
-### 6.5 Caja y facturación
+### 5.5 Caja y facturación
 
 - **Cobrar / Registrar Venta:** Permite registrar las ventas, calcular los importes y realizar el cobro correspondiente.
 - **Boletas Emitidas:** Permite consultar las boletas generadas y revisar los detalles de las ventas.
 
-### 6.6 Mantenimiento y salón
+### 5.6 Mantenimiento y salón
 
 - **Módulo de Limpieza:** Permite registrar y consultar las novedades y actividades relacionadas con la limpieza del restaurante.
 
-## 7. Roles y permisos de usuario
+## 6. Roles y permisos de usuario
 
 El sistema implementa cinco roles de usuario, cada uno con permisos específicos para garantizar el correcto funcionamiento y la seguridad de la información.
 
@@ -108,7 +92,7 @@ El sistema implementa cinco roles de usuario, cada uno con permisos específicos
 
 Cada trabajador debe ingresar con sus propias credenciales. El sistema restringe el acceso a los módulos de acuerdo con el rol asignado.
 
-## 8. Requisitos para la instalación
+## 7. Requisitos para la instalación
 
 Para ejecutar el proyecto en un equipo local se necesitan los siguientes componentes:
 
@@ -120,7 +104,7 @@ Para ejecutar el proyecto en un equipo local se necesitan los siguientes compone
 - Visual Studio Code (recomendado).
 - Navegador web actualizado.
 
-## 9. Instalación y configuración del proyecto
+## 8. Instalación y configuración del proyecto
 
 ### Paso 1. Obtener el proyecto
 
@@ -199,7 +183,7 @@ El sistema mostrará la pantalla de inicio de sesión para ingresar con las cred
 
 **Importante:** Los comandos de migración y seeders deben ejecutarse según la configuración y los datos disponibles en el proyecto.
 
-## 10. Usuarios y credenciales de acceso
+## 9. Usuarios y credenciales de acceso
 
 El sistema cuenta con cinco perfiles de usuario. Para realizar las pruebas de funcionamiento, se deben utilizar cuentas previamente registradas y asignadas a cada rol.
 
@@ -230,7 +214,7 @@ limpieza@eldorado.com
 CONTRASEÑA 
 123456 
 
-## 11. Seguridad del sistema
+## 10. Seguridad del sistema
 
 El sistema incorpora mecanismos de seguridad para proteger la información y controlar las operaciones realizadas por los usuarios.
 
@@ -245,7 +229,7 @@ Entre las principales medidas implementadas se encuentran:
 - Control de permisos para las operaciones del sistema.
 - Protección de las credenciales y variables de entorno mediante el archivo `.env`.
 
-## 12. Base de datos
+## 11. Base de datos
 
 El sistema utiliza MySQL como gestor de base de datos relacional para almacenar la información correspondiente a:
 
@@ -260,7 +244,7 @@ El sistema utiliza MySQL como gestor de base de datos relacional para almacenar 
 
 La estructura de la base de datos se administra mediante las migraciones de Laravel y los modelos Eloquent.
 
-## 13. Pruebas y validaciones
+## 12. Pruebas y validaciones
 
 Durante el desarrollo se consideran pruebas para verificar el correcto funcionamiento de los principales procesos:
 
@@ -280,7 +264,7 @@ Para ejecutar las pruebas automatizadas de Laravel se utiliza:
 php artisan test
 ```
 
-## 14. Limitaciones del sistema
+## 13. Limitaciones del sistema
 
 La versión desarrollada presenta las siguientes limitaciones:
 
@@ -289,7 +273,7 @@ La versión desarrollada presenta las siguientes limitaciones:
 - No cuenta con integración directa con plataformas externas de delivery.
 - El funcionamiento depende de la disponibilidad del servidor y de la conexión de red configurada para el entorno de despliegue.
 
-## 15. Mejoras futuras
+## 14. Mejoras futuras
 
 Se consideran las siguientes mejoras para futuras versiones:
 
