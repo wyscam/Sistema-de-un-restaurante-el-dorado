@@ -200,7 +200,7 @@ CONTRASEÑA
 123456 
 ROL N°3 COCINERO 
 USUARIO 
-cocinero@eldorado.com 
+cocina@eldorado.com 
 CONTRASEÑA 
 123456 
 ROL N° 4 CAJERO 
