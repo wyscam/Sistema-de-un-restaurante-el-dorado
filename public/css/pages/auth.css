@@ -1,0 +1,57 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Estilos para el Módulo de Autenticación (Login)
+ */
+
+body.auth-body {
+    font-family: var(--font-sans);
+    background: var(--gradient-login);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.auth-body .brand-title {
+    font-family: var(--font-serif);
+    letter-spacing: 2px;
+    color: var(--dorado-accent);
+}
+
+.login-card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--login-shadow);
+    max-width: 900px;
+    width: 100%;
+}
+
+.login-banner {
+    background: linear-gradient(135deg, rgba(26, 31, 44, 0.95), rgba(184, 134, 11, 0.9)), 
+                url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80') center/cover;
+    color: #FFFFFF;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-logo {
+    object-fit: cover;
+    position: relative;
+    top: -5px;
+    border: 3px solid var(--dorado-accent);
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.login-subtitle {
+    color: var(--dorado-light);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.login-mobile-logo {
+    object-fit: contain;
+}

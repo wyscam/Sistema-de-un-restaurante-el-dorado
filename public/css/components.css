@@ -1,0 +1,140 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Componentes de UI Reutilizables (Tarjetas, Botones, Badges, Tablas y Formularios)
+ */
+
+/* ==========================================================================
+   Tarjetas (Cards)
+   ========================================================================== */
+.card-custom {
+    border: none;
+    border-radius: 12px;
+    background: var(--card-bg);
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-custom:hover {
+    box-shadow: var(--card-shadow-hover);
+}
+
+.card-custom .card-header {
+    background-color: transparent;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* ==========================================================================
+   Botones de Acción
+   ========================================================================== */
+.btn-dorado {
+    background: var(--gradient-dorado-btn);
+    color: #FFFFFF;
+    font-weight: 600;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50rem;
+    box-shadow: 0 4px 12px rgba(184, 134, 11, 0.25);
+    transition: all 0.25s ease;
+}
+
+.btn-dorado:hover,
+.btn-dorado:focus {
+    background: var(--gradient-dorado-hover);
+    color: var(--dorado-light);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(184, 134, 11, 0.35);
+}
+
+.btn-dorado:active {
+    transform: translateY(0);
+}
+
+/* Botones con estilo píldora y sombras */
+.btn-pill {
+    border-radius: 50rem;
+}
+
+/* ==========================================================================
+   Badges de Roles de Personal
+   ========================================================================== */
+.badge-role {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.35rem 0.75rem;
+    border-radius: 50rem;
+    letter-spacing: 0.3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.badge-admin {
+    background-color: var(--role-admin) !important;
+    color: #FFFFFF !important;
+}
+
+.badge-cajero {
+    background-color: var(--role-cajero) !important;
+    color: #FFFFFF !important;
+}
+
+.badge-mozo {
+    background-color: var(--role-mozo) !important;
+    color: #FFFFFF !important;
+}
+
+.badge-cocina {
+    background-color: var(--role-cocina) !important;
+    color: #FFFFFF !important;
+}
+
+.badge-limpieza {
+    background-color: var(--role-limpieza) !important;
+    color: #FFFFFF !important;
+}
+
+/* ==========================================================================
+   Tablas Estilizadas
+   ========================================================================== */
+.table-custom th {
+    background-color: #F8FAFC;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.table-custom td {
+    vertical-align: middle;
+    border-color: var(--border-color);
+}
+
+/* ==========================================================================
+   Formularios y Controles
+   ========================================================================== */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--dorado-accent);
+    box-shadow: 0 0 0 0.25rem rgba(218, 165, 32, 0.2);
+}
+
+.input-group-text {
+    border-color: var(--border-color);
+}
+
+/* Chips de Demostración */
+.demo-chip {
+    cursor: pointer;
+    font-size: 0.78rem;
+    transition: all 0.2s ease;
+    border: 1px solid var(--border-color);
+    background-color: #FFFFFF;
+}
+
+.demo-chip:hover {
+    border-color: var(--dorado-accent);
+    background-color: var(--dorado-soft);
+    transform: scale(1.02);
+}

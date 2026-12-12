@@ -1,0 +1,44 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Estilos para el Panel de Control Principal (Dashboard)
+ */
+
+.dashboard-stat-card {
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--card-shadow-hover);
+}
+
+.dashboard-icon-box {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.stock-alert-item {
+    transition: background-color 0.2s ease;
+}
+
+.stock-alert-item:hover {
+    background-color: #F8FAFC !important;
+}
+
+.dashboard-action-card {
+    background: #FFFFFF;
+    transition: all 0.25s ease;
+    border-color: var(--border-color) !important;
+}
+
+.dashboard-action-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--dorado-primary) !important;
+    box-shadow: 0 4px 12px rgba(184, 134, 11, 0.15);
+    background-color: var(--dorado-soft);
+}

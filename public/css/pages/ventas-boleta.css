@@ -1,0 +1,104 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Estilos para Facturación en Caja y Emisión de Boletas Electrónicas (Ticket)
+ */
+
+/* ==========================================================================
+   Caja y Punto de Venta (POS)
+   ========================================================================== */
+.billing-table-scroll {
+    max-height: 280px;
+    overflow-y: auto;
+}
+
+.metodo-pago-selector .btn-check:checked + .btn {
+    border-color: var(--dorado-primary);
+    background-color: var(--dorado-soft);
+    color: var(--dorado-dark);
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   Formato de Boleta Electrónica Térmica (Ticket 80mm)
+   ========================================================================== */
+body.ticket-body {
+    background-color: #ECEFF1;
+    font-family: var(--font-sans);
+    padding: 20px 0;
+}
+
+.ticket-wrapper {
+    max-width: 380px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    padding: 24px 20px;
+    box-shadow: var(--ticket-shadow);
+    border-radius: 8px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-dark);
+}
+
+.ticket-header {
+    text-align: center;
+    border-bottom: 1px dashed var(--text-secondary);
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+.ticket-title {
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.ticket-box {
+    border: 1px solid var(--text-dark);
+    border-radius: 4px;
+    padding: 6px;
+    margin: 10px 0;
+    text-align: center;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.ticket-table th,
+.ticket-table td {
+    padding: 4px 0;
+}
+
+.ticket-footer {
+    border-top: 1px dashed var(--text-secondary);
+    padding-top: 12px;
+    margin-top: 14px;
+    text-align: center;
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.ticket-note {
+    font-size: 10px;
+}
+
+/* Reglas de Impresión Térmica */
+@media print {
+    body.ticket-body {
+        background: #FFFFFF !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .ticket-wrapper {
+        box-shadow: none !important;
+        border: none !important;
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+}

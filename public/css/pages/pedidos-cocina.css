@@ -1,0 +1,53 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Estilos para Producción de Cocina (KDS) y Toma de Pedidos (Salón)
+ */
+
+/* ==========================================================================
+   KDS - Pantalla de Comandas de Cocina
+   ========================================================================== */
+.kds-card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kds-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.kds-card-header {
+    font-weight: 700;
+}
+
+.kds-item-nota {
+    font-style: italic;
+    color: #DC2626;
+    padding-left: 1.5rem;
+}
+
+/* ==========================================================================
+   Toma y Creación de Pedidos (Salón)
+   ========================================================================== */
+.cart-items-scroll {
+    max-height: 380px;
+    overflow-y: auto;
+}
+
+.product-picker-scroll {
+    max-height: 520px;
+    overflow-y: auto;
+}
+
+.product-order-card {
+    cursor: pointer;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+.product-order-card:hover {
+    border-color: var(--dorado-accent);
+    background-color: var(--dorado-soft);
+    transform: translateY(-2px);
+}

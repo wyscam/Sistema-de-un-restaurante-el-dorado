@@ -1,0 +1,61 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Sistema de Gestión Gastronómica
+ * Variables Globales de Diseño y Paleta Corporativa
+ */
+
+:root {
+    /* Paleta Institucional El Dorado */
+    --dorado-primary: #B8860B;
+    --dorado-dark: #8B6508;
+    --dorado-light: #FFF8DC;
+    --dorado-accent: #DAA520;
+    --dorado-hover: #9E7409;
+    --dorado-soft: #FCF6E8;
+
+    /* Gradientes Corporativos */
+    --gradient-dorado: linear-gradient(135deg, var(--dorado-dark) 0%, var(--dorado-primary) 100%);
+    --gradient-dorado-btn: linear-gradient(135deg, var(--dorado-primary) 0%, var(--dorado-accent) 100%);
+    --gradient-dorado-hover: linear-gradient(135deg, var(--dorado-dark) 0%, var(--dorado-primary) 100%);
+    --gradient-sidebar: linear-gradient(180deg, #1A1F2C 0%, #12151E 100%);
+    --gradient-login: linear-gradient(135deg, #1A1F2C 0%, #0F1219 100%);
+
+    /* Interfaz y Navegación */
+    --sidebar-bg: #1A1F2C;
+    --sidebar-hover: #262D3D;
+    --sidebar-border: rgba(255, 255, 255, 0.08);
+    --topbar-bg: #FFFFFF;
+    --body-bg: #F4F6F9;
+    --card-bg: #FFFFFF;
+
+    /* Tipografía y Textos */
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --font-serif: 'Cinzel', Georgia, serif;
+    --font-mono: 'Inconsolata', 'Courier New', Courier, monospace;
+
+    --text-primary: #2D3748;
+    --text-secondary: #718096;
+    --text-muted: #A0AEC0;
+    --text-dark: #1A202C;
+
+    /* Bordes y Sombras */
+    --border-color: #E2E8F0;
+    --border-color-dark: #CBD5E0;
+    --card-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    --card-shadow-hover: 0 6px 18px rgba(0, 0, 0, 0.08);
+    --modal-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    --ticket-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+    /* Badges de Roles del Personal */
+    --role-admin: #6B46C1;
+    --role-cajero: #2B6CB0;
+    --role-mozo: #2C7A7B;
+    --role-cocina: #DD6B20;
+    --role-limpieza: #4A5568;
+
+    /* Estados Operativos */
+    --status-disponible: #28a745;
+    --status-ocupada: #dc3545;
+    --status-limpieza: #ffc107;
+    --status-mantenimiento: #6c757d;
+}

@@ -1,0 +1,39 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Estilos para Catálogo e Inventario (Productos, Categorías e Insumos)
+ */
+
+.inventory-table td {
+    vertical-align: middle;
+}
+
+.stock-badge-critical {
+    background-color: #FEE2E2 !important;
+    color: #DC2626 !important;
+    border: 1px solid #FCA5A5;
+    font-weight: 700;
+}
+
+.stock-badge-low {
+    background-color: #FEF3C7 !important;
+    color: #D97706 !important;
+    border: 1px solid #FCD34D;
+    font-weight: 600;
+}
+
+.stock-badge-ok {
+    background-color: #DCFCE7 !important;
+    color: #16A34A !important;
+    border: 1px solid #86EFAC;
+    font-weight: 600;
+}
+
+.category-pill {
+    background-color: #F1F5F9;
+    color: #475569;
+    border: 1px solid var(--border-color);
+    padding: 0.25rem 0.6rem;
+    border-radius: 50rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}

@@ -1,0 +1,179 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Estilos para Reportes Ejecutivos, Administración de Personal y Módulo de Limpieza
+ */
+
+/* ==========================================================================
+   Reportes de Ventas y Finanzas
+   ========================================================================== */
+.report-header {
+    border-bottom: 2px solid var(--dorado-primary);
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.report-summary-box {
+    background: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.25rem 1rem;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.report-summary-box:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--card-shadow);
+}
+
+/* Tabla de ranking: columnas fijas y texto ajustado para evitar scroll horizontal */
+.report-top-table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+.report-top-table th,
+.report-top-table td {
+    padding: 0.55rem 0.45rem;
+    vertical-align: middle;
+}
+
+.report-top-table th {
+    font-size: 0.78rem;
+    white-space: nowrap;
+}
+
+.report-top-table th:first-child,
+.report-top-table td:first-child {
+    padding-left: 0.8rem;
+}
+
+.report-top-table th:last-child,
+.report-top-table td:last-child {
+    padding-right: 0.8rem;
+}
+
+.report-top-table th:nth-child(1) { width: 12%; }
+.report-top-table th:nth-child(2) { width: 31%; }
+.report-top-table th:nth-child(3) { width: 27%; }
+.report-top-table th:nth-child(4) { width: 13%; }
+.report-top-table th:nth-child(5) { width: 17%; }
+
+.report-top-table td:nth-child(2),
+.report-top-table td:nth-child(3) {
+    overflow-wrap: anywhere;
+}
+
+.report-top-table td:nth-child(4),
+.report-top-table td:nth-child(5) {
+    white-space: nowrap;
+}
+
+.report-top-table .badge {
+    white-space: normal;
+    line-height: 1.2;
+    text-align: left;
+}
+
+@media (max-width: 1199.98px) and (min-width: 768px) {
+    .report-top-table {
+        font-size: 0.8rem;
+    }
+
+    .report-top-table th {
+        font-size: 0.7rem;
+    }
+
+    .report-top-table th,
+    .report-top-table td {
+        padding: 0.45rem 0.3rem;
+    }
+
+    .report-top-table th:first-child,
+    .report-top-table td:first-child {
+        padding-left: 0.55rem;
+    }
+
+    .report-top-table th:last-child,
+    .report-top-table td:last-child {
+        padding-right: 0.55rem;
+    }
+
+    .report-top-table th:nth-child(1) { width: 15%; }
+    .report-top-table th:nth-child(2) { width: 27%; }
+    .report-top-table th:nth-child(3) { width: 24%; }
+    .report-top-table th:nth-child(4) { width: 15%; }
+    .report-top-table th:nth-child(5) { width: 19%; }
+}
+
+@media (max-width: 767.98px) {
+    .report-top-table {
+        font-size: 0.8rem;
+    }
+
+    .report-top-table th {
+        font-size: 0.7rem;
+    }
+
+    .report-top-table th,
+    .report-top-table td {
+        padding: 0.45rem 0.3rem;
+    }
+
+    .report-top-table th:first-child,
+    .report-top-table td:first-child {
+        padding-left: 0.55rem;
+    }
+
+    .report-top-table th:last-child,
+    .report-top-table td:last-child {
+        padding-right: 0.55rem;
+    }
+
+    .report-top-table th:nth-child(1) { width: 18%; }
+    .report-top-table th:nth-child(2) { width: 37%; }
+    .report-top-table th:nth-child(4) { width: 20%; }
+    .report-top-table th:nth-child(5) { width: 25%; }
+
+    .report-top-table th:nth-child(3),
+    .report-top-table td:nth-child(3) {
+        display: none;
+    }
+}
+
+/* ==========================================================================
+   Módulo de Limpieza y Mantenimiento de Salón
+   ========================================================================== */
+.novedades-scroll {
+    max-height: 380px;
+    overflow-y: auto;
+}
+
+.limpieza-status-pill {
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* ==========================================================================
+   Impresión de Informe Ejecutivo
+   ========================================================================== */
+body.report-print-body {
+    background-color: #FFFFFF;
+    font-family: var(--font-sans);
+    color: var(--text-dark);
+    font-size: 13px;
+}
+
+@media print {
+    body.report-print-body {
+        font-size: 11px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .report-header {
+        border-bottom-width: 1px !important;
+    }
+}

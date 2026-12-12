@@ -1,0 +1,9 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Hoja de Estilos Principal (Agregador Global)
+ */
+
+@import url('variables.css');
+@import url('base.css');
+@import url('layout.css');
+@import url('components.css');

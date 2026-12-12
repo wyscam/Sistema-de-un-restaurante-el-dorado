@@ -1,0 +1,116 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Estilos de Estructura General (Layout), Navegación y Reglas de Impresión
+ */
+
+/* Contenedor Principal Flex */
+body.d-flex {
+    min-height: 100vh;
+}
+
+/* Barra Lateral (Sidebar) */
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: var(--sidebar-bg);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.sidebar .brand-location {
+    color: #FFD700;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    text-shadow: 0 0 6px rgba(255, 215, 0, 0.35);
+}
+
+.sidebar .nav-link {
+    color: #A0AEC0;
+    font-weight: 500;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    margin: 2px 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.2s ease;
+}
+
+.sidebar .nav-link:hover {
+    color: #FFFFFF;
+    background: var(--sidebar-hover);
+}
+
+.sidebar .nav-link.active {
+    background: var(--gradient-dorado);
+    color: #FFFFFF;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(184, 134, 11, 0.35);
+}
+
+.sidebar .nav-link i {
+    font-size: 1.1rem;
+}
+
+.sidebar .section-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #718096;
+    padding: 1rem 1.5rem 0.4rem;
+    font-weight: 700;
+}
+
+/* Área de Contenido Principal */
+.content-area {
+    flex: 1;
+    min-width: 0;
+    background-color: var(--body-bg);
+}
+
+/* Barra de Navegación Superior */
+.top-navbar {
+    background: var(--topbar-bg);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0.75rem 1.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+/* Pie de Página */
+footer.border-top {
+    border-color: var(--border-color) !important;
+}
+
+/* ==========================================================================
+   Reglas Universales de Impresión (@media print)
+   ========================================================================== */
+@media print {
+    .no-print,
+    .sidebar,
+    .top-navbar,
+    footer {
+        display: none !important;
+    }
+
+    .content-area {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        background: #FFFFFF !important;
+    }
+
+    body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+        font-size: 11px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .card,
+    .card-custom {
+        box-shadow: none !important;
+        border: 1px solid #CBD5E0 !important;
+    }
+}

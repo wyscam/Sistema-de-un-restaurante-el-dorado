@@ -1,0 +1,134 @@
+/**
+ * Restaurante El Dorado - Espinar, Cusco
+ * Estilos Base y Normalización Tipográfica
+ */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: var(--body-bg);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+    padding: 0;
+}
+
+/* Tipografía de Marca */
+.brand-title {
+    font-family: var(--font-serif);
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* Scrollbars Modernos y Suaves */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #F1F1F1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+}
+
+/* Clases Utilitarias Consistentes (Reemplazo de estilos inline) */
+.text-xs {
+    font-size: 0.72rem !important;
+}
+
+.text-xxs {
+    font-size: 0.65rem !important;
+}
+
+.label-uppercase-xs {
+    font-size: 0.72rem !important;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.form-text-xs {
+    font-size: 0.75rem !important;
+}
+
+/* Avatares y Círculos de Estado */
+.avatar-sm {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
+    border-radius: 50%;
+}
+
+.avatar-xs {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    min-height: 28px;
+    border-radius: 50%;
+}
+
+.badge-rank-circle {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 0.85rem;
+}
+
+/* Clases para anchos de columna en tablas */
+.col-qty {
+    width: 110px;
+}
+
+.col-qty-sm {
+    width: 70px;
+}
+
+.col-action {
+    width: 35px;
+}
+
+.col-action-sm {
+    width: 30px;
+}
+
+.col-w-5 {
+    width: 5%;
+}
+
+.col-w-55 {
+    width: 55%;
+}
+
+.col-w-20 {
+    width: 20%;
+}
+
+.col-w-48 {
+    width: 48%;
+}
+
+.col-w-14 {
+    width: 14%;
+}
+
+.col-w-18 {
+    width: 18%;
+}
